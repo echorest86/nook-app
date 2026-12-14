@@ -1,5 +1,7 @@
 # Nook website
 
+**Live:** https://echorest86.github.io/nook-app/ (repository: github.com/echorest86/nook-app). To publish changes, edit files here and run `site/publish.sh "What changed"`.
+
 A plain HTML and CSS site with no build step. It has four pages: `index.html` (landing), `privacy.html` (privacy policy), `support.html` (help and FAQ) and `404.html`.
 
 ## Already done
